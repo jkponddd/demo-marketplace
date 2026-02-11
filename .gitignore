@@ -67,3 +67,5 @@ prisma/migrations/
 *.swp
 *.swo
 *.bak
+
+/src/generated/prisma

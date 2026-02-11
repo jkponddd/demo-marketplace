@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Sans_Thai } from 'next/font/google'
-import "./globals.css";
+import './globals.css'
+import { Prompt } from 'next/font/google'
 
-
-
-const thai = IBM_Plex_Sans_Thai({
-  subsets: ['thai'],
+const prompt = Prompt({
+  subsets: ['latin', 'thai'],
   weight: ['300', '400', '500', '600', '700'],
+  variable: '--font-prompt',
 })
 
 export const metadata: Metadata = {
@@ -21,11 +20,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${thai.className} antialiased`}
-      >
+      <body className={`${prompt.variable} font-prompt bg-gray-100 antialiased`}>
         {children}
       </body>
     </html>
   );
 }
+
