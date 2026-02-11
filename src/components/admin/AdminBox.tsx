@@ -18,7 +18,7 @@ export default function AdminBox({
     }[variant];
 
     return (
-        <div className={`${variantClass} text-white p-6 rounded-lg shadow`}>
+        <div className={`${variantClass} p-6 rounded-lg shadow`}>
             <p className="text-sm opacity-80">{title}</p>
             <h3 className="text-2xl font-bold">{value}</h3>
         </div>

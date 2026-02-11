@@ -5,7 +5,7 @@ export default function AdminLayout({
 }) {
   return (
     <div className="flex min-h-screen">
-      <aside className="w-64 bg-gray-800 text-white p-4 hidden lg:block">
+      <aside className="w-64 bg-primary text-white p-4 hidden lg:block">
         <h2 className="mb-6 font-semibold">Admin Panel</h2>
         <ul className="space-y-2 text-sm">
           <li className="hover:text-primary">Dashboard</li>
